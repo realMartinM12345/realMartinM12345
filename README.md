@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hey I am Martin 
 
-<!--
-**realMartinM12345/realMartinM12345** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently looking for work within the IT field 
+### My key skills
+- Motivated
+- Creative
+- Critical thinker
 
-Here are some ideas to get you started:
+### Coding languages I can use 
+- Python
+- C#
+- HTML5
+- CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Software I am familiar with
+- Microsoft word, power point, excel
+- Google docs, slides, sheets, mail, drive
+- unity
+- blender
+- file explorer
+
+     
